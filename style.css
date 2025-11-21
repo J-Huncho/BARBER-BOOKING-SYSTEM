@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; padding: 20px; background: #f9f9f9; }
+h2 { text-align: center; }
+form { width: 420px; margin: 10px auto 40px; background: #fff; padding: 16px; border-radius: 8px; box-shadow: 0 0 6px rgba(0,0,0,0.05); }
+input, select { width: 100%; padding: 8px; margin: 6px 0 12px; box-sizing: border-box; }
+button { padding: 10px 14px; background: #222; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+a { color: #0645ad; text-decoration: none; }
+.error { color: #b00020; background: #ffecec; padding: 8px; border-radius: 4px; }
+table { width: 95%; margin: 16px auto; border-collapse: collapse; background: #fff; }
+th, td { padding: 8px; border: 1px solid #ddd; text-align: left; }
